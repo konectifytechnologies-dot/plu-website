@@ -1,0 +1,56 @@
+import { 
+    IconBrandFacebook, 
+    IconDeviceMobile, 
+    IconBrandTelegram, 
+    IconMailOpened, 
+    IconMap2, 
+    IconAt, 
+    IconBrandPinterest , 
+    IconMapPin, 
+    IconMail, 
+    IconPhone, 
+    IconBrandInstagram, 
+    IconBrandX, 
+    IconBrandTiktok, 
+    IconBrandWhatsapp, 
+    IconBrandLinkedin, 
+    IconBrandYoutube, 
+    IconBrandGoogle,
+    IconBuilding,
+    IconBed,
+    IconMaximize,
+    IconBath,
+    IconCarGarage,
+    IconStar,
+    IconStarFilled
+} from "@tabler/icons-react";
+
+const iconMap = {
+    IconBrandFacebook,
+    IconBrandInstagram,
+    IconBrandX,
+    IconBrandTiktok, 
+    IconBrandWhatsapp, 
+    IconBrandLinkedin, 
+    IconBrandYoutube, 
+    IconBrandGoogle,
+    IconBrandPinterest,
+    IconMail, 
+    IconPhone,
+    IconMailOpened, 
+    IconMap2, 
+    IconAt,
+    IconMapPin,
+    IconBrandTelegram,
+    IconDeviceMobile,
+    IconBuilding,
+    IconBed,
+    IconMaximize,
+    IconBath,
+    IconCarGarage,
+    IconStar,
+    IconStarFilled
+    
+};
+
+export default iconMap
