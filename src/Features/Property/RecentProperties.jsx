@@ -39,7 +39,7 @@ export default function RecentProperties() {
           Could not load recent properties.
         </p>
       ) : properties.length > 0 ? (
-        <div className="grid grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {properties.map((property) => (
             <PropertyCard
               key={property.id}

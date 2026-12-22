@@ -39,7 +39,7 @@ export default function RecentLandlords() {
           Could not load recent landlords.
         </p>
       ) : landlords.length > 0 ? (
-        <div className="grid grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {landlords.map((landlord) => (
             <LandlordCard key={landlord.id} landlord={landlord} />
           ))}

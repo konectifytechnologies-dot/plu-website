@@ -59,9 +59,7 @@ export default function Login() {
             
           </div>
           <h6 className="text-xl text-gray-500 font-sans">Login</h6>
-          <p className="text-sm text-gray-500 font-figtree">
-           Login To Edit Your Website
-          </p>
+          
         </div>
         {error && <ErrorAlert error={error} />}
         {/* Form */}

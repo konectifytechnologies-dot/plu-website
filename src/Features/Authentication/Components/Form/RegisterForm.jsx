@@ -187,10 +187,10 @@ export default function RegisterForm(){
                             <p className="text-destructive mt-2 text-xs" role="alert" aria-live="polite">{formik.errors.cpassword}
                         </p>} 
                     </div>
-                    <div className="flex items-center gap-2 py-4">
+                    {/*<div className="flex items-center gap-2 py-4">
                         <Checkbox id="confirm" onChange={(event) => setChecked(event.currentTarget.checked)} />
                         <Label htmlFor="confirm" className="font-figtree">Accept Our <a href="https://disqav.com/terms" target="_blank" className="text-blue-900 font-semibold">Terms & Conditions</a></Label>
-                    </div>
+                    </div>*/}
                     <Submitbtn text="Create Account" type="submit" fullwidth={true} loading={loading} />
                 </form>
         </>
